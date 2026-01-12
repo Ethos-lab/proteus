@@ -1,0 +1,71 @@
+{
+  "measurement_type": "client",
+  "timestamp": "20250807_161722",
+  "space_statistics": {
+    "line_level": {
+      "total_lines": 1555005,
+      "total_size_increase_bytes": 2106751,
+      "average_size_increase_bytes": 1.354819437879621,
+      "average_size_ratio": 1.0101253009911273,
+      "max_size_increase_bytes": 1000,
+      "min_size_increase_bytes": -3708
+    },
+    "pii_level": {
+      "ip_address": {
+        "count": 5582,
+        "average_size_increase_bytes": 107.4621999283411,
+        "average_size_ratio": 9.803767473419128,
+        "total_size_increase_bytes": 599854
+      },
+      "mac": {
+        "count": 6895,
+        "average_size_increase_bytes": 103.0,
+        "average_size_ratio": 7.058823529412468,
+        "total_size_increase_bytes": 710185
+      },
+      "bssid": {
+        "count": 3106,
+        "average_size_increase_bytes": 96.90341274951706,
+        "average_size_ratio": 5.19639407598209,
+        "total_size_increase_bytes": 300982
+      },
+      "url": {
+        "count": 2853,
+        "average_size_increase_bytes": 5.773922187171398,
+        "average_size_ratio": 1.8229118877038397,
+        "total_size_increase_bytes": 16473
+      },
+      "email": {
+        "count": 38,
+        "average_size_increase_bytes": 77.10526315789474,
+        "average_size_ratio": 3.090586141993284,
+        "total_size_increase_bytes": 2930
+      },
+      "bt_payload": {
+        "count": 168,
+        "average_size_increase_bytes": 107.0,
+        "average_size_ratio": 9.230769230769264,
+        "total_size_increase_bytes": 17976
+      },
+      "hostname": {
+        "count": 6,
+        "average_size_increase_bytes": 91.0,
+        "average_size_ratio": 4.137931034482759,
+        "total_size_increase_bytes": 546
+      },
+      "imei": {
+        "count": 7,
+        "average_size_increase_bytes": 99.57142857142857,
+        "average_size_ratio": 5.877551020408164,
+        "total_size_increase_bytes": 697
+      },
+      "android_id": {
+        "count": 1,
+        "average_size_increase_bytes": 94.0,
+        "average_size_ratio": 4.615384615384615,
+        "total_size_increase_bytes": 94
+      }
+    }
+  },
+  "raw_data_file": "raw/client_raw_space_20250807_161722.jsonl"
+}

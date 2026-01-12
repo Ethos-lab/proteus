@@ -1,0 +1,76 @@
+{
+  "measurement_type": "server",
+  "timestamp": "20250807_160041",
+  "space_statistics": {
+    "line_level": {
+      "total_lines": 643639,
+      "total_size_increase_bytes": -81618754,
+      "average_size_increase_bytes": -126.80827917512767,
+      "average_size_ratio": 0.5922696876963968,
+      "max_size_increase_bytes": -118,
+      "min_size_increase_bytes": -11875
+    },
+    "pii_level": {
+      "ip_address": {
+        "count": 94374,
+        "average_size_increase_bytes": -96.0,
+        "average_size_ratio": 0.20000000000035606,
+        "total_size_increase_bytes": -9059904
+      },
+      "bssid": {
+        "count": 303511,
+        "average_size_increase_bytes": -96.0,
+        "average_size_ratio": 0.19999999999893794,
+        "total_size_increase_bytes": -29137056
+      },
+      "mac": {
+        "count": 238468,
+        "average_size_increase_bytes": -96.0,
+        "average_size_ratio": 0.19999999999944207,
+        "total_size_increase_bytes": -22892928
+      },
+      "url": {
+        "count": 40805,
+        "average_size_increase_bytes": -96.0,
+        "average_size_ratio": 0.1999999999998718,
+        "total_size_increase_bytes": -3917280
+      },
+      "email": {
+        "count": 2800,
+        "average_size_increase_bytes": -96.0,
+        "average_size_ratio": 0.19999999999999654,
+        "total_size_increase_bytes": -268800
+      },
+      "bt_payload": {
+        "count": 556,
+        "average_size_increase_bytes": -96.0,
+        "average_size_ratio": 0.20000000000000187,
+        "total_size_increase_bytes": -53376
+      },
+      "hostname": {
+        "count": 99,
+        "average_size_increase_bytes": -96.0,
+        "average_size_ratio": 0.19999999999999962,
+        "total_size_increase_bytes": -9504
+      },
+      "imei": {
+        "count": 102,
+        "average_size_increase_bytes": -96.0,
+        "average_size_ratio": 0.1999999999999996,
+        "total_size_increase_bytes": -9792
+      },
+      "phone": {
+        "count": 44,
+        "average_size_increase_bytes": -96.0,
+        "average_size_ratio": 0.2,
+        "total_size_increase_bytes": -4224
+      },
+      "android_id": {
+        "count": 91,
+        "average_size_increase_bytes": -96.0,
+        "average_size_ratio": 0.19999999999999965,
+        "total_size_increase_bytes": -8736
+      }
+    }
+  }
+}

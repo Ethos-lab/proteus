@@ -1,0 +1,16 @@
+# Core dependencies
+cryptography>=44.0.0  # For encryption and certificate handling
+cffi>=1.17.1         # Required by cryptography
+pycparser>=2.22      # Required by cffi
+python-dotenv>=1.0.0 # For environment variable management
+
+# Type checking and extensions
+typing_extensions>=4.3.0
+mypy>=1.0.0          # For type checking (development)
+
+# Testing
+pytest>=7.0.0        # For unit testing (development)
+pytest-cov>=4.0.0    # For test coverage (development)
+
+# Documentation
+pdoc3>=0.10.0        # For generating documentation (development)

@@ -1,0 +1,52 @@
+{
+  "measurement_type": "server",
+  "timestamp": "20250807_162625",
+  "timing_statistics": {
+    "pii_extraction": {
+      "count": 1555005,
+      "total_seconds": 2.062668329803273,
+      "average_seconds": 1.3264705449842754e-06,
+      "min_seconds": 9.25036147236824e-07,
+      "max_seconds": 0.00031194696202874184,
+      "median_seconds": 1.2351665645837784e-06
+    },
+    "total_line_processing": {
+      "count": 1555005,
+      "total_seconds": 23.09065162180923,
+      "average_seconds": 1.4849245900694358e-05,
+      "min_seconds": 1.027504913508892e-05,
+      "max_seconds": 0.045427418081089854,
+      "median_seconds": 1.2030825018882751e-05
+    },
+    "date_extraction": {
+      "count": 13727,
+      "total_seconds": 0.30605962220579386,
+      "average_seconds": 2.2296177038376473e-05,
+      "min_seconds": 1.6164034605026245e-05,
+      "max_seconds": 0.003433158854022622,
+      "median_seconds": 1.918477937579155e-05
+    },
+    "key_derivation": {
+      "count": 13727,
+      "total_seconds": 0.08169929147697985,
+      "average_seconds": 5.951722261016963e-06,
+      "min_seconds": 4.473840817809105e-06,
+      "max_seconds": 0.0002618699800223112,
+      "median_seconds": 5.465000867843628e-06
+    },
+    "decryption": {
+      "count": 15466,
+      "total_seconds": 1.0633430934976786,
+      "average_seconds": 6.875359456211552e-05,
+      "min_seconds": 4.3201958760619164e-05,
+      "max_seconds": 0.001057859044522047,
+      "median_seconds": 6.23469240963459e-05
+    },
+    "overall": {
+      "total_operations": 3152930,
+      "total_time_seconds": 26.604421958792955,
+      "average_time_per_operation": 8.437999561929049e-06
+    }
+  },
+  "raw_data_file": "raw/server_raw_timing_20250807_162625.jsonl"
+}

@@ -1,0 +1,65 @@
+{
+  "measurement_type": "server",
+  "timestamp": "20250807_162625",
+  "space_statistics": {
+    "line_level": {
+      "total_lines": 13727,
+      "total_size_increase_bytes": -1871100,
+      "average_size_increase_bytes": -136.30800611932688,
+      "average_size_ratio": 0.5823188476519218,
+      "max_size_increase_bytes": -118,
+      "min_size_increase_bytes": -944
+    },
+    "pii_level": {
+      "ip_address": {
+        "count": 5516,
+        "average_size_increase_bytes": -96.0,
+        "average_size_ratio": 0.2000000000000206,
+        "total_size_increase_bytes": -529536
+      },
+      "bssid": {
+        "count": 3106,
+        "average_size_increase_bytes": -96.0,
+        "average_size_ratio": 0.20000000000000137,
+        "total_size_increase_bytes": -298176
+      },
+      "mac": {
+        "count": 3773,
+        "average_size_increase_bytes": -96.0,
+        "average_size_ratio": 0.20000000000000917,
+        "total_size_increase_bytes": -362208
+      },
+      "url": {
+        "count": 2853,
+        "average_size_increase_bytes": -96.0,
+        "average_size_ratio": 0.19999999999999746,
+        "total_size_increase_bytes": -273888
+      },
+      "email": {
+        "count": 38,
+        "average_size_increase_bytes": -96.0,
+        "average_size_ratio": 0.2000000000000001,
+        "total_size_increase_bytes": -3648
+      },
+      "bt_payload": {
+        "count": 168,
+        "average_size_increase_bytes": -96.0,
+        "average_size_ratio": 0.19999999999999962,
+        "total_size_increase_bytes": -16128
+      },
+      "hostname": {
+        "count": 6,
+        "average_size_increase_bytes": -96.0,
+        "average_size_ratio": 0.19999999999999998,
+        "total_size_increase_bytes": -576
+      },
+      "imei": {
+        "count": 6,
+        "average_size_increase_bytes": -96.0,
+        "average_size_ratio": 0.19999999999999998,
+        "total_size_increase_bytes": -576
+      }
+    }
+  },
+  "raw_data_file": "raw/server_raw_space_20250807_162625.jsonl"
+}

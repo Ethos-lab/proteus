@@ -1,0 +1,264 @@
+{
+  "measurement_type": "server",
+  "timestamp": "20250807_160041",
+  "file_statistics": {
+    "total_files_processed": 25,
+    "total_input_size_bytes": 3703800502,
+    "total_output_size_bytes": 3622181748,
+    "total_size_increase_bytes": -81618754,
+    "overall_size_ratio": 0.9779635123555043,
+    "total_lines_processed": 30348042,
+    "files": [
+      {
+        "input_file": "exported_data/logs/duplicate_type1/issue_1/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type1/issue_1/applogcat.log",
+        "input_size_bytes": 192729877,
+        "output_size_bytes": 190858777,
+        "size_difference_bytes": -1871100,
+        "size_ratio": 0.9902915934512841,
+        "lines_processed": 1555005,
+        "timestamp": 1754596579.1837132
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type1/issue_10/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type1/issue_10/applogcat.log",
+        "input_size_bytes": 191894502,
+        "output_size_bytes": 185808658,
+        "size_difference_bytes": -6085844,
+        "size_ratio": 0.9682854696900071,
+        "lines_processed": 1617268,
+        "timestamp": 1754596594.2560954
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type1/issue_11/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type1/issue_11/applogcat.log",
+        "input_size_bytes": 206214318,
+        "output_size_bytes": 202242627,
+        "size_difference_bytes": -3971691,
+        "size_ratio": 0.9807399843108857,
+        "lines_processed": 1748399,
+        "timestamp": 1754596608.6942546
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type1/issue_2/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type1/issue_2/applogcat.log",
+        "input_size_bytes": 182262063,
+        "output_size_bytes": 181078759,
+        "size_difference_bytes": -1183304,
+        "size_ratio": 0.9935076780075731,
+        "lines_processed": 1947863,
+        "timestamp": 1754596621.1796653
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type1/issue_3/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type1/issue_3/applogcat.log",
+        "input_size_bytes": 195252157,
+        "output_size_bytes": 190073949,
+        "size_difference_bytes": -5178208,
+        "size_ratio": 0.9734793813314954,
+        "lines_processed": 1614353,
+        "timestamp": 1754596636.379011
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type1/issue_4/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type1/issue_4/applogcat.log",
+        "input_size_bytes": 119004837,
+        "output_size_bytes": 115665580,
+        "size_difference_bytes": -3339257,
+        "size_ratio": 0.9719401573567972,
+        "lines_processed": 986637,
+        "timestamp": 1754596645.463234
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type1/issue_5/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type1/issue_5/applogcat.log",
+        "input_size_bytes": 173354637,
+        "output_size_bytes": 171888408,
+        "size_difference_bytes": -1466229,
+        "size_ratio": 0.9915420260722533,
+        "lines_processed": 1416950,
+        "timestamp": 1754596655.7065923
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type1/issue_6/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type1/issue_6/applogcat.log",
+        "input_size_bytes": 184172937,
+        "output_size_bytes": 180578743,
+        "size_difference_bytes": -3594194,
+        "size_ratio": 0.9804846789189228,
+        "lines_processed": 1523892,
+        "timestamp": 1754596668.1460373
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type1/issue_7/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type1/issue_7/applogcat.log",
+        "input_size_bytes": 189248719,
+        "output_size_bytes": 184590084,
+        "size_difference_bytes": -4658635,
+        "size_ratio": 0.9753835321865507,
+        "lines_processed": 1615529,
+        "timestamp": 1754596682.347865
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type1/issue_8/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type1/issue_8/applogcat.log",
+        "input_size_bytes": 214696664,
+        "output_size_bytes": 197480043,
+        "size_difference_bytes": -17216621,
+        "size_ratio": 0.9198095551219184,
+        "lines_processed": 1669009,
+        "timestamp": 1754596709.1982732
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type1/issue_9/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type1/issue_9/applogcat.log",
+        "input_size_bytes": 180620528,
+        "output_size_bytes": 176161414,
+        "size_difference_bytes": -4459114,
+        "size_ratio": 0.9753122524367773,
+        "lines_processed": 1503415,
+        "timestamp": 1754596723.6683319
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type2/issue_1/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type2/issue_1/applogcat.log",
+        "input_size_bytes": 117003206,
+        "output_size_bytes": 116638118,
+        "size_difference_bytes": -365088,
+        "size_ratio": 0.9968796752458219,
+        "lines_processed": 914695,
+        "timestamp": 1754596729.6970885
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type2/issue_10/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type2/issue_10/applogcat.log",
+        "input_size_bytes": 125731724,
+        "output_size_bytes": 123101399,
+        "size_difference_bytes": -2630325,
+        "size_ratio": 0.9790798621356691,
+        "lines_processed": 954322,
+        "timestamp": 1754596739.2212121
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type2/issue_11/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type2/issue_11/applogcat.log",
+        "input_size_bytes": 122042496,
+        "output_size_bytes": 119499149,
+        "size_difference_bytes": -2543347,
+        "size_ratio": 0.9791601525422751,
+        "lines_processed": 982544,
+        "timestamp": 1754596748.7781675
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type2/issue_12/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type2/issue_12/applogcat.log",
+        "input_size_bytes": 130012226,
+        "output_size_bytes": 125280216,
+        "size_difference_bytes": -4732010,
+        "size_ratio": 0.9636033460422406,
+        "lines_processed": 1027004,
+        "timestamp": 1754596761.2387676
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type2/issue_13/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type2/issue_13/applogcat.log",
+        "input_size_bytes": 122881826,
+        "output_size_bytes": 121430948,
+        "size_difference_bytes": -1450878,
+        "size_ratio": 0.9881929000631875,
+        "lines_processed": 1005147,
+        "timestamp": 1754596769.6531591
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type2/issue_14/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type2/issue_14/applogcat.log",
+        "input_size_bytes": 123994008,
+        "output_size_bytes": 122522809,
+        "size_difference_bytes": -1471199,
+        "size_ratio": 0.9881349185841303,
+        "lines_processed": 1013893,
+        "timestamp": 1754596777.3960752
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type2/issue_2/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type2/issue_2/applogcat.log",
+        "input_size_bytes": 119337348,
+        "output_size_bytes": 116759139,
+        "size_difference_bytes": -2578209,
+        "size_ratio": 0.9783956234723769,
+        "lines_processed": 967567,
+        "timestamp": 1754596786.5410676
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type2/issue_3/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type2/issue_3/applogcat.log",
+        "input_size_bytes": 109274404,
+        "output_size_bytes": 108821273,
+        "size_difference_bytes": -453131,
+        "size_ratio": 0.9958532741116575,
+        "lines_processed": 871622,
+        "timestamp": 1754596792.4882872
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type2/issue_4/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type2/issue_4/applogcat.log",
+        "input_size_bytes": 110793196,
+        "output_size_bytes": 110377939,
+        "size_difference_bytes": -415257,
+        "size_ratio": 0.9962519629815535,
+        "lines_processed": 889114,
+        "timestamp": 1754596798.4720223
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type2/issue_5/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type2/issue_5/applogcat.log",
+        "input_size_bytes": 113164223,
+        "output_size_bytes": 110315286,
+        "size_difference_bytes": -2848937,
+        "size_ratio": 0.9748247553469263,
+        "lines_processed": 943074,
+        "timestamp": 1754596807.7284577
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type2/issue_6/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type2/issue_6/applogcat.log",
+        "input_size_bytes": 117608879,
+        "output_size_bytes": 115223737,
+        "size_difference_bytes": -2385142,
+        "size_ratio": 0.9797197114683832,
+        "lines_processed": 874920,
+        "timestamp": 1754596816.8431938
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type2/issue_7/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type2/issue_7/applogcat.log",
+        "input_size_bytes": 130542183,
+        "output_size_bytes": 127058328,
+        "size_difference_bytes": -3483855,
+        "size_ratio": 0.9733124196337363,
+        "lines_processed": 1041385,
+        "timestamp": 1754596827.6110315
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type2/issue_8/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type2/issue_8/applogcat.log",
+        "input_size_bytes": 119310862,
+        "output_size_bytes": 118626926,
+        "size_difference_bytes": -683936,
+        "size_ratio": 0.9942676132873803,
+        "lines_processed": 800692,
+        "timestamp": 1754596833.7413545
+      },
+      {
+        "input_file": "exported_data/logs/duplicate_type2/issue_9/applogcat.log",
+        "output_file": "server/decrypted_logs/duplicate_type2/issue_9/applogcat.log",
+        "input_size_bytes": 112652682,
+        "output_size_bytes": 110099439,
+        "size_difference_bytes": -2553243,
+        "size_ratio": 0.9773352666383921,
+        "lines_processed": 863743,
+        "timestamp": 1754596841.8106434
+      }
+    ]
+  }
+}

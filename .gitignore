@@ -1,0 +1,42 @@
+# Python related
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Log files and directories
+*.log
+logs/
+processed_logs/
+client/privacy_filter.log
+Android_v2.zip
+applogcat.log
+exported_data/logs/
+exported_data/metrics/raw/
+
+# Sensitive files and environment
+*.pem
+*.key
+*.db
+client/passkeys.db
+certs/
+.env.local
+.env
+
+# IDE specific
+.idea/
+#.vscode/
+#.github/
+*.swp
+*.swo
+
+# Distribution
+build/
+dist/
+downloads/
+.eggs/

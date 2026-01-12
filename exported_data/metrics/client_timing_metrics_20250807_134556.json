@@ -1,0 +1,51 @@
+{
+  "measurement_type": "client",
+  "timestamp": "20250807_134556",
+  "timing_statistics": {
+    "date_extraction": {
+      "count": 30348042,
+      "total_seconds": 284.2583946888335,
+      "average_seconds": 9.366613987447147e-06,
+      "min_seconds": 3.7695281207561493e-07,
+      "max_seconds": 0.0033518250565975904,
+      "median_seconds": 8.418923243880272e-06
+    },
+    "pii_detection": {
+      "count": 30347799,
+      "total_seconds": 1215.3177928179502,
+      "average_seconds": 4.004632404537641e-05,
+      "min_seconds": 1.718592830002308e-05,
+      "max_seconds": 0.012142403982579708,
+      "median_seconds": 3.9760954678058624e-05
+    },
+    "total_line_processing": {
+      "count": 30348042,
+      "total_seconds": 1914.938505902188,
+      "average_seconds": 6.309924396118167e-05,
+      "min_seconds": 2.629123628139496e-06,
+      "max_seconds": 0.024222637061029673,
+      "median_seconds": 5.3649069741368294e-05
+    },
+    "key_derivation": {
+      "count": 987684,
+      "total_seconds": 3.7783643854781985,
+      "average_seconds": 3.825478984653187e-06,
+      "min_seconds": 2.6349443942308426e-06,
+      "max_seconds": 0.0008133777882903814,
+      "median_seconds": 3.5730190575122833e-06
+    },
+    "encryption": {
+      "count": 987684,
+      "total_seconds": 213.2099352204241,
+      "average_seconds": 0.00021586857256007395,
+      "min_seconds": 3.514206036925316e-05,
+      "max_seconds": 0.0070974440313875675,
+      "median_seconds": 0.00023816898465156555
+    },
+    "overall": {
+      "total_operations": 93019251,
+      "total_time_seconds": 3631.502993014874,
+      "average_time_per_operation": 3.9040337929778363e-05
+    }
+  }
+}

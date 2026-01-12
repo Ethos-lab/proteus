@@ -1,0 +1,24 @@
+{
+  "measurement_type": "server",
+  "timestamp": "20250807_162625",
+  "file_statistics": {
+    "total_files_processed": 1,
+    "total_input_size_bytes": 192729877,
+    "total_output_size_bytes": 190858777,
+    "total_size_increase_bytes": -1871100,
+    "overall_size_ratio": 0.9902915934512841,
+    "total_lines_processed": 1555005,
+    "files": [
+      {
+        "input_file": "exported_data/logs/Android.log",
+        "output_file": "server/decrypted_logs/Android.log",
+        "input_size_bytes": 192729877,
+        "output_size_bytes": 190858777,
+        "size_difference_bytes": -1871100,
+        "size_ratio": 0.9902915934512841,
+        "lines_processed": 1555005,
+        "timestamp": 1754598385.3609889
+      }
+    ]
+  }
+}
