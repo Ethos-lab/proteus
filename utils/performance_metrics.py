@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Performance measurement utilities for the privacy filter system.
+Performance measurement utilities for the Proteus system.
 Handles timing measurements and space complexity analysis using streaming statistics.
 """
 

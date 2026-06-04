@@ -19,7 +19,7 @@ from utils.performance_metrics import PerformanceMetrics
 from client.dice_cert.dice_cert import DiceCert
 
 debug_mode = os.getenv('DEBUG', 'false').lower() == 'true'
-log_file = os.getenv('LOG_FILE', 'client/privacy_filter.log')
+log_file = os.getenv('LOG_FILE', 'client/proteus.log')
 
 # Set up logger with explicit boolean
 logger = setup_logger(log_file=log_file, debug=bool(debug_mode))

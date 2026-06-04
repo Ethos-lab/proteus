@@ -1,5 +1,5 @@
 """
-Log processing module with privacy filtering capabilities.
+Log processing module for Proteus: PII detection and encryption in Android log files.
 This module handles PII detection and encryption in Android log files.
 """
 

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Main entry point for the privacy filter application.
-This script demonstrates the usage of all components: DICE certificate handling,
-key generation, passkey management, and log processing with PII protection.
+Main entry point for the Proteus client.
+Demonstrates DICE certificate handling, key generation, passkey management,
+and log processing with PII detection and encryption.
 """
 
 import base64
@@ -135,14 +135,14 @@ def main():
     """Main execution function."""
     # Set up logging
     debug_mode = os.getenv('DEBUG', 'false').lower() == 'true'
-    log_file = os.getenv('LOG_FILE', 'client/privacy_filter.log')
+    log_file = os.getenv('LOG_FILE', 'client/proteus.log')
     
     # Use OUTPUT_LOG_DIR from environment or default
     output_log_dir = os.getenv('OUTPUT_LOG_DIR', 'exported_data/logs')
 
     # Set up logger with explicit boolean
     logger = setup_logger(log_file=log_file, debug=bool(debug_mode))
-    logger.info("Starting privacy filter application")
+    logger.info("Starting Proteus client")
 
     if debug_mode:
         logger.debug("Debug logging enabled")

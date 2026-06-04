@@ -1,4 +1,4 @@
-"""Centralized logging configuration for the privacy filter application."""
+"""Centralized logging configuration for the Proteus client."""
 
 import logging
 import os
@@ -22,7 +22,7 @@ else:
 debug_mode = os.getenv('DEBUG', 'false').lower() == 'true'
 
 
-def setup_logger(log_file: str = "client/privacy_filter.log", debug: bool = debug_mode) -> logging.Logger:
+def setup_logger(log_file: str = "client/proteus.log", debug: bool = debug_mode) -> logging.Logger:
     """
     Set up the application logger with both file and console handlers.
     Overwrites the log file on each run.
@@ -42,13 +42,13 @@ def setup_logger(log_file: str = "client/privacy_filter.log", debug: bool = debu
             logger.removeHandler(handler)
     
     # Create logger
-    logger = logging.getLogger('privacy_filter')
+    logger = logging.getLogger('proteus')
     
     # Set the level
     logger.setLevel(logging.DEBUG if debug else logging.INFO)
     
     # Create logger
-    logger = logging.getLogger('privacy_filter')
+    logger = logging.getLogger('proteus')
     logger.setLevel(logging.DEBUG if debug else logging.INFO)
     
     # Create formatters
