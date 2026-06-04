@@ -26,6 +26,15 @@ proteus/
 └── .env.example
 ```
 
+## Setting Up a Conda Environment
+
+```sh
+conda create -n proteus-env python=3.13 -y
+conda activate proteus-env
+pip install -r requirements.txt
+python -m pip check   # verify installation
+```
+
 ## Quick Start
 
 **1. Install dependencies:**
@@ -60,14 +69,6 @@ Decrypted logs are written to `server/decrypted_logs/`.
 
 Set `TEST=false` (the default) to process multiple log files from `client/logs/duplicate_type1/` and `client/logs/duplicate_type2/` instead of a single file.
 
-## Setting Up a Conda Environment
-
-```sh
-conda create -n proteus-env python=3.13 -y
-conda activate proteus-env
-pip install -r requirements.txt
-python -m pip check   # verify installation
-```
 
 ## License
 
